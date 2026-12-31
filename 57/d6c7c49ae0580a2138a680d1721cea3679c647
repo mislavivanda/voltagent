@@ -1,0 +1,41 @@
+.changeset/sandbox-daytona-v2.md
+  s_45553f36185757::t_8728e38bfa4f22 28
+packages/sandbox-daytona/README.md
+  s_45553f36185757::t_9c60df99834db4 83-93,101,103,109-121
+packages/sandbox-daytona/src/index.ts
+  s_45553f36185757::t_debe7c41f3b429 9,50-56
+packages/sandbox-daytona/src/output.ts
+  s_45553f36185757::t_0d72ad985e3610 11
+packages/sandbox-daytona/src/shell.ts
+  s_45553f36185757::t_e239c484316719 3
+packages/sandbox-daytona/src/v2.spec.ts
+  s_45553f36185757::t_ca1d7f676f53d7 1,14,21,54,109,224-253,306,315,391-420,507-509,541-543,547-576,591,593,597-609,761-771,825-834,846-848,856-871
+packages/sandbox-daytona/src/v2.ts
+  s_45553f36185757::t_fa2a5a94ce03df 3,9,14,20,30,38,63-64,66,68-69,100-104,122,124-131,193,209-238,245,253,258,270-275,277,284,310,319-331,334,349-354,367,369-374,376-382,384,422,425,429-432,434,455,497,515,521,524
+website/docs/workspaces/sandbox.md
+  s_6c087a08d09896::t_31e2b0809ee95c 263,265,341,343-348
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "57d6c7c49ae0580a2138a680d1721cea3679c647",
+  "prompts": {},
+  "sessions": {
+    "s_45553f36185757": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d32efab8dffehPFP6oer1nk6He",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_6c087a08d09896": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d32ed9bb6ffeJo9D4zvlcJ4bTY",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
