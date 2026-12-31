@@ -1,0 +1,23 @@
+packages/sandbox-daytona/README.md
+  s_45553f36185757::t_42ad5dd8576cdc 100
+packages/sandbox-daytona/src/v2.spec.ts
+  s_45553f36185757::t_0170a0ab4f6eb0 33,267,271,273-274,301,304,306-310,312,314-317,319-324,326,353,358-359,729,902,966,971,979-980,985,989-990,1002,1015,1066
+packages/sandbox-daytona/src/v2.ts
+  s_45553f36185757::t_ecfb5dc7894226 198-201,242-245,278-279,289,292-294,350,354-355,393-395,397-402,408-409,412-416,418,469-472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d4bdfdc3197d528942a7adcf16f1a8ce20ade186",
+  "prompts": {},
+  "sessions": {
+    "s_45553f36185757": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d32efab8dffehPFP6oer1nk6He",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
